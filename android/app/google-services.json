@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "756987964153",
+    "project_id": "yiqimakan",
+    "storage_bucket": "yiqimakan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:756987964153:android:2468b43f29aa559c1ed028",
+        "android_client_info": {
+          "package_name": "com.example.yiqimakan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVVYckKcYs03CVkDptK3CcI6b0gyu9IbY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
